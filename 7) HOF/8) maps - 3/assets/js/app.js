@@ -178,13 +178,23 @@ cl(result8)
 //by using maps 
 
 
-let result9=companies.map((params)=>{
-    return {
+// let result9=companies.map((params)=>{
+//     return {
+//         compName:params.name,
+//         details:`the name of company is ${params.name},categoary is ${params.category} and it run for ${params.start}-${params.end} Years`
+//     }
+
+
+// })
+
+//or
+
+let result9=companies.map((params)=>( {
         compName:params.name,
         details:`the name of company is ${params.name},categoary is ${params.category} and it run for ${params.start}-${params.end} Years`
-    }
+    
 
 
-})
+}))
 
 cl(result9)
