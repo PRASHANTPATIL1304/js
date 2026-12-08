@@ -1,0 +1,13 @@
+Hof:
+  array helping method, a function which accepts another function which accepts another function as 
+  argument is called Hof
+
+
+callback function: 
+                 a function which passed as argument in another function
+                 or
+                 a function we will call after something happened or execute
+
+nameofarrayy.foreach(callbackfunc(pass>parameter>params){
+            params>this parameter gives us element of the arraay one by one 
+})

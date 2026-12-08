@@ -1,0 +1,7 @@
+cdn:
+
+project not request actual server when project uploaded
+
+project download browser request nearest server to download
+
+learn about d-flex justify-content-between

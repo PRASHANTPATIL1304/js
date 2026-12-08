@@ -1,0 +1,4 @@
+no extra points given only revision
+
+
+//printing array of object using loop
