@@ -198,3 +198,27 @@ let result9=companies.map((params)=>( {
 }))
 
 cl(result9)
+
+
+//practice 4:
+
+// [
+//     {
+//         compName:"company one",
+//         lifeSpan:"1981-2003",
+//         duration:"run for 22 years",
+//         catg:'the category is finance'
+//     }
+// ]
+
+
+let result10=companies.map(params=>{
+    return{
+        compName:params.name,
+        lifeSpan:`${params.end}-${params.start}`,
+        duration:`Run for ${params.end-params.start} Years`,
+        catg:`the category is ${params.category}`
+    }
+})
+
+cl(result10)
