@@ -131,3 +131,60 @@ let result6= companies.map(comp=> {
 })
 
 cl(result6)
+
+
+
+//practice 3:
+
+// [
+
+//     {
+//         compName:'company one'
+//         details:'the name of company is company one,category is finance and it run for 22 years'
+//     }
+// ]
+
+//by using for loop
+
+let result7=[]
+
+for(i=0;i<companies.length;i++){
+    let obj={
+        compName:companies[i].name,
+        details:`the name of company is ${companies[i].name},categoary is ${companies[i].category} and it run for ${companies[i].start}-${companies[i].end} Years`
+    }
+        result7.push(obj)
+}
+
+cl(result7)
+
+
+//by using foreach
+
+let result8=[]
+
+companies.forEach((params)=>{
+    let obj={
+        compName:params.name,
+        details:`the name of company is ${params.name},categoary is ${params.category} and it run for ${params.start}-${params.end} Years`
+    }
+        result8.push(obj)
+
+})
+
+cl(result8)
+
+
+//by using maps 
+
+
+let result9=companies.map((params)=>{
+    return {
+        compName:params.name,
+        details:`the name of company is ${params.name},categoary is ${params.category} and it run for ${params.start}-${params.end} Years`
+    }
+
+
+})
+
+cl(result9)
