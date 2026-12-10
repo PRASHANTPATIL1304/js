@@ -1,0 +1,20 @@
+innerhtml ,innertext ,textcontent ,get and set
+
+
+
+// short trick: convert it into array
+
+// const listGroup=Array.from(document.getElementsByClassName('list-group-item'));
+// const listGroup=[...document.getElementsByClassName('list-group-item')];
+// cl(listGroup,typeof listGroup)
+
+
+
+// listGroup.forEach(ele=>ele.classList.add('active'))
+
+//or
+listGroup.forEach(ele=>{
+    ele.classList.add("active01")
+})
+
+
