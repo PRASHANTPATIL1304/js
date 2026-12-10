@@ -5,3 +5,6 @@ for(let i=0;i<companies.length;i++){
         result.push(companies[i]);
     }
 }
+
+
+difference toLowerCase.indexOf,toLowerCase.includes,toLowerCase.trim method 

@@ -8,7 +8,7 @@ const cl=console.log
 
 
 var companies = [
-    { name: "Company One", category: "Finance", start: 1981, end: 2003 },
+    { name: "Company One", category: "Finance retail", start: 1981, end: 2003 },
     { name: "Company Two", category: "Retail", start: 1992, end: 2008 },
     { name: "Company Three", category: "Auto", start: 1999, end: 2007 },
     { name: "Company Four", category: "Retail", start: 1989, end: 2010 },
@@ -19,14 +19,6 @@ var companies = [
     { name: "Company Nine", category: "Retail", start: 1981, end: 1989 }
 ];
 
-let result9=[]
-
-for(let i=0;i<companies.length;i++){
-    let age=(companies[i].end-companies[i].start)
-    if(age>=10){
-        result9.push(companies[i]);
-    }
-}
 
 
 //practice 1: create a array of company who category is retail
@@ -85,7 +77,7 @@ companies.forEach((params)=>{
 
 cl(result3)
 
-
+//or indexof
 
 let result4=[]
 
@@ -97,7 +89,7 @@ companies.forEach((params)=>{
 
 cl(result4)
 
-
+//orincludes
 
 let result5=[]
 
@@ -109,4 +101,15 @@ companies.forEach((params)=>{
 
 cl(result5)
 
+
+//by using filter
+
+let result6=companies.filter((params)=>{
+   // return (params.category.toLowerCase().trim()==='retail')
+   // return (params.category.toLowerCase().indexOf('retail')>-1)
+     return (params.category.toLowerCase().includes('retail'))
+
+})
+
+cl(result6)
 
