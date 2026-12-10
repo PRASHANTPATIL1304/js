@@ -33,17 +33,20 @@ for(let i=0;i<companies.length;i++){
 
 
 
-//using for loop
+//using for loop using combination of toLowerCase and trim
 
-// let result=[]
+let result=[]
 
-// for(let i=0;i<companies.length;i++){
-//     if(companies[i].category.toLowerCase().trim()==='retail'){   //due to trim due to space to lowecase because retail in capital ad small
-//         result.push(companies[i]);
-//     }
-// }
+for(let i=0;i<companies.length;i++){
+    if(companies[i].category.toLowerCase().trim()==='retail'){   //due to trim due to space to lowecase because retail in capital ad small
+        result.push(companies[i]);
+    }
+}
 
-// cl(result)
+cl(result)
+
+
+//or using indexof
 
 
 let result1=[]
@@ -56,10 +59,54 @@ for(let i=0;i<companies.length;i++){
 
 cl(result1)
 
+//or using includes
 
+
+let result2=[]
 
 for(let i=0;i<companies.length;i++){
     if(companies[i].category.toLowerCase().includes('retail')){
-        
+              result2.push(companies[i])
     }
 }
+
+cl(result2)
+
+
+//by using foreach
+
+let result3=[]
+
+companies.forEach((params)=>{
+    if(params.category.toLowerCase().trim()==='retail'){
+        result3.push(params)
+    }
+})
+
+cl(result3)
+
+
+
+let result4=[]
+
+companies.forEach((params)=>{
+    if(params.category.toLowerCase().indexOf('retail')>-1){
+        result3.push(params)
+    }
+})
+
+cl(result4)
+
+
+
+let result5=[]
+
+companies.forEach((params)=>{
+    if(params.category.toLowerCase().includes('retail')){
+        result5.push(params)
+    }
+})
+
+cl(result5)
+
+
