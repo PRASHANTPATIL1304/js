@@ -1,0 +1,65 @@
+const cl=console.log 
+
+//filter
+//we have given array with aat least one condition
+//we have to create a array of those element who pass the given condition
+//length of the new array may be may not  be=length of given array
+
+
+
+var companies = [
+    { name: "Company One", category: "Finance", start: 1981, end: 2003 },
+    { name: "Company Two", category: "Retail", start: 1992, end: 2008 },
+    { name: "Company Three", category: "Auto", start: 1999, end: 2007 },
+    { name: "Company Four", category: "Retail", start: 1989, end: 2010 },
+    { name: "Company Five", category: "Technology", start: 2009, end: 2014 },
+    { name: "Company Six", category: "Finance", start: 1987, end: 2010 },
+    { name: "Company Seven", category: "Auto", start: 1986, end: 1996 },
+    { name: "Company Eight", category: "Technology", start: 2011, end: 2016 },
+    { name: "Company Nine", category: "Retail", start: 1981, end: 1989 }
+];
+
+let result9=[]
+
+for(let i=0;i<companies.length;i++){
+    let age=(companies[i].end-companies[i].start)
+    if(age>=10){
+        result9.push(companies[i]);
+    }
+}
+
+
+//practice 1: create a array of company who category is retail
+
+
+
+//using for loop
+
+// let result=[]
+
+// for(let i=0;i<companies.length;i++){
+//     if(companies[i].category.toLowerCase().trim()==='retail'){   //due to trim due to space to lowecase because retail in capital ad small
+//         result.push(companies[i]);
+//     }
+// }
+
+// cl(result)
+
+
+let result1=[]
+
+for(let i=0;i<companies.length;i++){
+    if(companies[i].category.toLowerCase().indexOf('retail')>-1){    //special case study this case
+        result1.push(companies[i]);
+    }
+}
+
+cl(result1)
+
+
+
+for(let i=0;i<companies.length;i++){
+    if(companies[i].category.toLowerCase().includes('retail')){
+        
+    }
+}
