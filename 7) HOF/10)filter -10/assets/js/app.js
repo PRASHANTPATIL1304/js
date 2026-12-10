@@ -107,9 +107,19 @@ cl(result5)
 let result6=companies.filter((params)=>{
    // return (params.category.toLowerCase().trim()==='retail')
    // return (params.category.toLowerCase().indexOf('retail')>-1)
-     return (params.category.toLowerCase().includes('retail'))
+    return (params.category.toLowerCase().includes('retail'))
 
 })
 
 cl(result6)
 
+
+//return both containing finance and retail 
+
+let result7=companies.filter((params)=>{
+   
+    return (params.category.toLowerCase().includes('retail') ||params.category.toLowerCase().includes('finance'))
+
+})
+
+cl(result7)
