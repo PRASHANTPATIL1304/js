@@ -1,0 +1,34 @@
+form>submit
+
+form control(radio,input)>>change 
+
+//crud=>create,read,update,delete
+
+
+//frontend to backend communcation by api
+
+when we give input in form object create email,contact,pass,fullname,mobileno goes to backend store in database object(mongodb)
+
+
+//what is server side pagination example when we filter  show 1-40 products outoff 10640 products
+
+
+//homework :known 3 example of crud operation how performed on facebook,netflix,flipcart
+
+//form control does not have innertext,innertext,textcontent it only has value
+
+
+
+//in form button default type is submit
+//outside form  button default type is button
+
+
+//event form ka hai submit click karne ke bad trigger ho gaya
+
+
+
+//thiss array Db(memory Db)
+let todoArr=[]
+
+todoArr.push(todoObj)
+

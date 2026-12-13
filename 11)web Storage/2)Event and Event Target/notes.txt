@@ -1,0 +1,54 @@
+//local storage database ke liye use nhi hota
+
+
+
+
+
+//authentication and authorization
+
+//form submit then callbackfunction then goes to backend to database 
+
+
+//7 types of authentication:who the user admin,customer and authorization:which type of data which he can access
+
+//userRole base: for customer ,admin different dashboard
+
+ 
+//jwt=json web tokens  :communication with backend
+
+jwt contain 3 parts:
+1 Headers
+2 payload
+3. jwt signature verification
+
+{
+    userRole:'buyer'.
+    tokens:'jwt'
+}
+this stored in local storage(meta deta stored)
+
+
+user login to dashboard api call to backend then check user login check by local storage tokens saved then decide authorized or unauthrized access
+
+then backend gives data when authentized user
+
+
+
+//now we perform create crud by using localstorage
+
+//rest api
+
+
+                                               - >callback 
+create post method -> save to database callback ->show on UI
+
+
+database get or fetch method -> get data successful-> show on UI
+
+
+update patch or put method ->database update data successful-> update on UI
+
+delete->dele method -> database deleted successful->be removed from Ui
+
+
+

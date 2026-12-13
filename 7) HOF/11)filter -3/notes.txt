@@ -1,0 +1,10 @@
+learn special case used indexof method
+
+for(let i=0;i<companies.length;i++){
+    if(companies[i].category.toLowerCase().indexOf('retail')>-1){    //special case study this case
+        result.push(companies[i]);
+    }
+}
+
+
+difference toLowerCase.indexOf,toLowerCase.includes,toLowerCase.trim method 

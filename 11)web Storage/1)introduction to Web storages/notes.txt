@@ -1,0 +1,42 @@
+
+
+
+
+//important:
+//web storage api 
+//geolocation
+//drag and drop
+//web workers
+//web sockets
+//fetch api
+
+//serving workers
+//INdexDB
+
+
+javascript(default)-single thread language (single function at a time ..not multi threading)
+
+
+restapi=used for froented and backend
+
+
+rxJs
+
+
+now we work on web storage and fetch api
+
+
+
+//localstorage data get permanent
+//session storage data get deleted when session completed or page change
+
+
+js--->json by method json.stringiFy(obj)
+
+json----->js obj  by method  json.parse(jsonobj)
+
+
+js and json differnece =>json key in double quote 
+
+
+data backend ko transfer karna paadega toh json main convert karna paadega
