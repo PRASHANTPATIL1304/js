@@ -1,0 +1,12 @@
+
+create =>post method =>new element should be created in UI
+
+read=> get api call=> we will get data from BE.to show on UI(templating)
+
+update =>patch/put method=> as soon as data is updated in Db,UI should updated
+
+Delete=>Delete method =>as soon as Delete the obj from Db ,it should remove/delete from UI
+
+RestApi protocol:set of rules methods post,get ,patch/put,delete
+
+read,update,delete need unique id 
